@@ -17,9 +17,11 @@ module.exports = {
     district: 'İzmit',
     city: 'Kocaeli',
     fullAddress: 'Cedit, Gazanfer Bilge Sk. No:1, 41300 İzmit/Kocaeli',
-    lat: 40.765648,
-    lng: 29.940243,
-    hasMap: '', // Google Maps CID eklendiğinde buraya yazılır
+    lat: 40.7673526,
+    lng: 29.8197179,
+    hasMap: 'https://www.google.com/maps?cid=3262508092013414702',
+    mapsUrl: 'https://maps.app.goo.gl/yTLsNbppVzsVpSa9A',
+    mapEmbedSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.7577469623907!2d29.819717876519857!3d40.76735263422502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86f1af4c9b877c17%3A0x2d46c1d2fd4c092e!2zU01OIE90byBLdXJ0YXLEsWPEsSBZb2wgWWFyZMSxbQ!5e0!3m2!1str!2str!4v1796997022413!5m2!1str!2str',
     sameAs: []  // Sosyal medya profilleri açıldığında buraya eklenir
   },
 

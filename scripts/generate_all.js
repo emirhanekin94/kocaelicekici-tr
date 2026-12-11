@@ -245,6 +245,8 @@ function generateHomePage() {
       addressCountry: 'TR'
     },
     geo: { '@type': 'GeoCoordinates', latitude: biz.contact.lat, longitude: biz.contact.lng },
+    ...(biz.contact.hasMap ? { hasMap: biz.contact.hasMap } : {}),
+    ...(biz.contact.sameAs && biz.contact.sameAs.length ? { sameAs: biz.contact.sameAs } : {}),
     openingHoursSpecification: [{
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
@@ -495,11 +497,12 @@ ${headerNav(null, '', '/')}
             <div><strong>Çalışma Saatleri</strong><span>7 Gün 24 Saat Kesintisiz Nöbetçi Filo</span></div>
           </div>
         </div>
-        <div id="map-facade" class="map-facade" data-lat="${biz.contact.lat}" data-lng="${biz.contact.lng}">
+        <div id="map-facade" class="map-facade" data-lat="${biz.contact.lat}" data-lng="${biz.contact.lng}" data-embed="${biz.contact.mapEmbedSrc || ''}">
           <span class="map-pin-circle">${ICONS.pin}</span>
           <h3>Kocaeli Çekici Merkez Konumu</h3>
           <p>${biz.contact.fullAddress}</p>
           <button type="button" id="load-map-btn" class="btn-load-map">${ICONS.pin}<span>İnteraktif Haritayı Yükle</span></button>
+          ${biz.contact.mapsUrl ? `<a href="${biz.contact.mapsUrl}" target="_blank" rel="noopener noreferrer" style="margin-top:10px;font-size:.9rem;font-weight:600;text-decoration:underline;">Google Haritalar’da Yol Tarifi Al</a>` : ''}
         </div>
       </div>
     </div>
@@ -1452,11 +1455,12 @@ ${headerNav(null, '', '/iletisim.html')}
         </div>
       </div>
 
-      <div id="map-facade" class="map-facade" data-lat="${biz.contact.lat}" data-lng="${biz.contact.lng}">
+      <div id="map-facade" class="map-facade" data-lat="${biz.contact.lat}" data-lng="${biz.contact.lng}" data-embed="${biz.contact.mapEmbedSrc || ''}">
         <span class="map-pin-circle">${ICONS.pin}</span>
         <h3>Kocaeli Çekici Merkez Konumu</h3>
         <p>${biz.contact.fullAddress}</p>
         <button type="button" id="load-map-btn" class="btn-load-map">${ICONS.pin}<span>İnteraktif Haritayı Yükle</span></button>
+        ${biz.contact.mapsUrl ? `<a href="${biz.contact.mapsUrl}" target="_blank" rel="noopener noreferrer" style="margin-top:10px;font-size:.9rem;font-weight:600;text-decoration:underline;">Google Haritalar’da Yol Tarifi Al</a>` : ''}
       </div>
     </div>
   </section>

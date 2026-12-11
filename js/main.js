@@ -142,13 +142,15 @@
   var mapFacade = document.getElementById('map-facade');
   if (loadMapBtn && mapFacade) {
     loadMapBtn.addEventListener('click', function () {
-      var lat = mapFacade.getAttribute('data-lat') || '40.765648';
-      var lng = mapFacade.getAttribute('data-lng') || '29.940243';
+      var embed = mapFacade.getAttribute('data-embed');
+      var lat = mapFacade.getAttribute('data-lat') || '40.7673526';
+      var lng = mapFacade.getAttribute('data-lng') || '29.8197179';
       var iframe = document.createElement('iframe');
       iframe.title = 'Kocaeli Çekici Merkez Konumu — İzmit';
       iframe.loading = 'lazy';
-      iframe.referrerPolicy = 'no-referrer-when-downgrade';
-      iframe.src = 'https://maps.google.com/maps?q=' + lat + ',' + lng + '&z=15&output=embed';
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.src = embed || ('https://maps.google.com/maps?q=' + lat + ',' + lng + '&z=15&output=embed');
       mapFacade.innerHTML = '';
       mapFacade.appendChild(iframe);
     });
