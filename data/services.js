@@ -99,7 +99,7 @@ module.exports = [
     ],
     steps: [
       'Aracınızı emniyet şeridine çekip dörtlüleri yakın ve bariyer arkasına geçin.',
-      '0536 861 39 55 hattımızdan arayıp yön bilgisini (İstanbul / Ankara yönü) paylaşın.',
+      '0545 196 54 41 hattımızdan arayıp yön bilgisini (İstanbul / Ankara yönü) paylaşın.',
       'En yakın gişeden çıkış yapan otoyol ekibimiz reflektörlü emniyetle aracınıza ulaşsın.',
       'Yerinde çözüm veya en yakın yetkili servise güvenli nakil gerçekleştirilsin.'
     ],

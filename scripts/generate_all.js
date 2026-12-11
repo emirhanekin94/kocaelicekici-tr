@@ -1038,7 +1038,7 @@ ${scripts('../')}`;
 // ============================================================================
 function generateBlogPages() {
   const blogDirFaqs = [
-    { q: 'Otoyolda aracım arızalandığında ilk olarak kimi aramalıyım?', a: 'Önce emniyet şeridine geçip bariyer arkasında güvenliğinizi alın; ardından 0536 861 39 55 nöbetçi çekici hattımızı arayarak canlı konum ve yön bilginizi paylaşın.' },
+    { q: 'Otoyolda aracım arızalandığında ilk olarak kimi aramalıyım?', a: 'Önce emniyet şeridine geçip bariyer arkasında güvenliğinizi alın; ardından 0545 196 54 41 nöbetçi çekici hattımızı arayarak canlı konum ve yön bilginizi paylaşın.' },
     { q: 'Otomatik vitesli aracımı arkadaşımın arabasıyla halatla çekebilir miyim?', a: 'Hayır, motor çalışmazken otomatik şanzıman yağlanmaz ve kısa mesafede dahi ciddi şanzıman hasarı oluşur; mutlaka kayar kasa kullanılmalıdır.' },
     { q: 'Kışın akümün bitmemesi için ne yapmalıyım?', a: '4 yaşını geçmiş akülerin soğuk öncesi voltaj testini yaptırın ve araçta kısa mesafeli kullanımdan sonra ara sıra 20–30 dakikalık kesintisiz sürüş yapın.' },
     { q: 'Kasko poliçem çekici ücretini karşılar mı?', a: 'Çoğu kasko poliçesinde yılda 1–2 kez çekici teminatı bulunur; verdiğimiz resmi KDV’li faturayla sigortanızdan geri ödeme talep edebilirsiniz.' }
@@ -1398,7 +1398,7 @@ ${scripts('')}`;
   // 5.3 İLETİŞİM (iletisim.html)
   const contactHtml = head({
     title: 'İletişim — 7/24 Kocaeli Acil Çekici Hattı | Kocaeli Çekici',
-    description: 'Kocaeli Çekici 7/24 telefon: 0536 861 39 55. Adres: Cedit, Gazanfer Bilge Sk. No:1, 41300 İzmit/Kocaeli. Hızlı konum ve acil kurtarıcı sevki.',
+    description: 'Kocaeli Çekici 7/24 telefon: 0545 196 54 41. Adres: Cedit, Gazanfer Bilge Sk. No:1, 41300 İzmit/Kocaeli. Hızlı konum ve acil kurtarıcı sevki.',
     canonical: '/iletisim.html',
     ogImage: biz.hero.desktopImage,
     jsonLd: {
@@ -1536,7 +1536,7 @@ ${scripts('')}`;
   // 5.5 404 SAYFASI (404.html)
   const page404 = head({
     title: 'Sayfa Bulunamadı (404) | Kocaeli Çekici',
-    description: 'Aradığınız sayfa bulunamadı. Kocaeli 7/24 acil çekici hattı: 0536 861 39 55.',
+    description: 'Aradığınız sayfa bulunamadı. Kocaeli 7/24 acil çekici hattı: 0545 196 54 41.',
     canonical: '',
     ogImage: biz.hero.desktopImage,
     noindex: true

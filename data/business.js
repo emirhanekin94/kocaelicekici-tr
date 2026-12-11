@@ -8,9 +8,9 @@ module.exports = {
   siteGuardId: 'kocaeli',
 
   contact: {
-    phoneDisplay: '0536 861 39 55',
-    phoneHref: '+905368613955',
-    whatsappNumber: '905368613955',
+    phoneDisplay: '0545 196 54 41',
+    phoneHref: '+905451965441',
+    whatsappNumber: '905451965441',
     email: 'info@kocaelicekici.tr',
     streetAddress: 'Cedit, Gazanfer Bilge Sk. No:1',
     postalCode: '41300',

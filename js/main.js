@@ -3,7 +3,7 @@
   'use strict';
 
   var cfg = window.__SITE_ADS__ || {};
-  var PHONE_WA = cfg.whatsappNumber || '905368613955';
+  var PHONE_WA = cfg.whatsappNumber || '905451965441';
   var BRAND = cfg.brandName || 'Kocaeli Çekici';
 
   // 1. Deferred GA4 & Google Ads Loader (First Interaction or 4000ms)

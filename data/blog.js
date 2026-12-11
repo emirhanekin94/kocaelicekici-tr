@@ -52,7 +52,7 @@ module.exports = [
         ]
       }
     ],
-    callout: 'Önemli Hatırlatma: Kuzey Marmara ve TEM tünelleri içinde aracınız durursa mutlaka acil durum cebine yönelin, aracı terk etmeden önce tünel içi acil yardım telefonunu veya 0536 861 39 55 nöbetçi hattımızı arayın.',
+    callout: 'Önemli Hatırlatma: Kuzey Marmara ve TEM tünelleri içinde aracınız durursa mutlaka acil durum cebine yönelin, aracı terk etmeden önce tünel içi acil yardım telefonunu veya 0545 196 54 41 nöbetçi hattımızı arayın.',
     table: {
       headers: ['Yol Tipi', 'Minimum Reflektör Mesafesi', 'Bekleme Konumu', 'Öncelikli Aksiyon'],
       rows: [
@@ -182,11 +182,11 @@ module.exports = [
         paragraphs: [
           '1) Söylediğiniz tutar KDV, otoyol geçişi ve yükleme dahil toplam net rakam mı? 2) Aracımın el freni kilitli / kapalı otoparkta; bunun için ek bir bedel var mı? 3) Çekici kaç dakikada konumuma ulaşır? 4) Taşıma sırasında emtia kaskosu geçerli mi? 5) Mobil POS ile kredi kartı ödemesi ve kurumsal fatura alabilir miyim?',
           'Bu 5 soruya net ve tereddütsüz yanıt veren bir kurtarma ekibiyle çalıştığınızda hem aracınız hem bütçeniz güvende olur.',
-          'Ayrıca kasko poliçenizdeki yıllık yol yardım ve çekici teminatını mutlaka kontrol edin. Çoğu sigorta şirketi kendi anlaşmalı aracıları çok yoğun olduğunda veya şehir dışı nakillerde müşterinin doğrudan çağırdığı yetkili oto çekicinin resmi KDV’li faturasını poliçe limiti dahilinde geri öder. Kocaeli Çekici olarak her operasyonda plaka, alış-teslim noktası ve tarih bilgisi eksiksiz işlenmiş resmi fatura düzenliyoruz; bu sayede hem şahıs hem şirket araçlarınızda muhasebe ve sigorta süreçleriniz hiçbir pürüz yaşamadan tamamlanır. Kocaeli içinde İzmit, Gebze, Körfez, Derince, Başiskele, Gölcük, Kartepe ve tüm otoyol bağlantılarında şeffaf fiyat bilgisi almak için 0536 861 39 55 numarasından günün her saati doğrudan saha ekibimize ulaşabilirsiniz.'
+          'Ayrıca kasko poliçenizdeki yıllık yol yardım ve çekici teminatını mutlaka kontrol edin. Çoğu sigorta şirketi kendi anlaşmalı aracıları çok yoğun olduğunda veya şehir dışı nakillerde müşterinin doğrudan çağırdığı yetkili oto çekicinin resmi KDV’li faturasını poliçe limiti dahilinde geri öder. Kocaeli Çekici olarak her operasyonda plaka, alış-teslim noktası ve tarih bilgisi eksiksiz işlenmiş resmi fatura düzenliyoruz; bu sayede hem şahıs hem şirket araçlarınızda muhasebe ve sigorta süreçleriniz hiçbir pürüz yaşamadan tamamlanır. Kocaeli içinde İzmit, Gebze, Körfez, Derince, Başiskele, Gölcük, Kartepe ve tüm otoyol bağlantılarında şeffaf fiyat bilgisi almak için 0545 196 54 41 numarasından günün her saati doğrudan saha ekibimize ulaşabilirsiniz.'
         ]
       }
     ],
-    callout: 'Şeffaf Fiyat Sözü: Kocaeli Çekici’de 0536 861 39 55 hattını aradığınızda konumunuza ve teslim adresinize göre tek bir sabit fiyat verilir; araç indirilene kadar bu rakam değişmez.',
+    callout: 'Şeffaf Fiyat Sözü: Kocaeli Çekici’de 0545 196 54 41 hattını aradığınızda konumunuza ve teslim adresinize göre tek bir sabit fiyat verilir; araç indirilene kadar bu rakam değişmez.',
     table: {
       headers: ['Kriter', 'Standart Binek Çekim', 'Özel Kurtarma (Vinç / Ahtapot)', 'Şehirlerarası Transfer'],
       rows: [
@@ -249,7 +249,7 @@ module.exports = [
         paragraphs: [
           'Aracınız çalıştıktan sonra hemen stop etmeyin. Ekibimiz dijital voltmetre ile şarj dinamosunun (alternatör) aküyü besleyip beslemediğini anında ölçer. Motor rölantideyken ölçüm 13.8V–14.4V arasındaysa şarj sistemi sağlıklıdır; aracınızı 25–30 dakika sürerek akünün toparlanmasını sağlayabilirsiniz.',
           'Eğer ölçüm 12.5V’un altında kalıyorsa sorun aküde değil şarj dinamosundadır. Bu durumda yolda tekrar stop etme riskine karşı aracınızı kayar kasa ile en yakın oto elektrik servisine güvenle ulaştırıyoruz.',
-          'Kış aylarına girmeden önce akü kutup başlarındaki oksitlenmeyi temizletmek, gevşek kelepçeleri sıktırmak ve özellikle İzmit, Kartepe ve Başiskele’nin soğuk gece koşullarında aracınızı uzun süre park halinde bırakacaksanız haftada en az iki kez 20 dakikalık sürüş yapmak akü ömrünü belirgin biçimde uzatır. Sabah erken saatte veya gece geç saatte marş problemi yaşadığınızda rastgele kablolarla aracın beynini riske atmak yerine 0536 861 39 55 hattımızdan akım korumalı dijital booster ekibimizi çağırarak birkaç dakika içinde güvenle yolunuza devam edebilirsiniz. Kapalı AVM otoparkları, site garajları ve otoyol dinlenme tesisleri dahil Kocaeli’nin her noktasında 7/24 yerinde akü takviye ve voltaj testi hizmetimiz aktiftir.'
+          'Kış aylarına girmeden önce akü kutup başlarındaki oksitlenmeyi temizletmek, gevşek kelepçeleri sıktırmak ve özellikle İzmit, Kartepe ve Başiskele’nin soğuk gece koşullarında aracınızı uzun süre park halinde bırakacaksanız haftada en az iki kez 20 dakikalık sürüş yapmak akü ömrünü belirgin biçimde uzatır. Sabah erken saatte veya gece geç saatte marş problemi yaşadığınızda rastgele kablolarla aracın beynini riske atmak yerine 0545 196 54 41 hattımızdan akım korumalı dijital booster ekibimizi çağırarak birkaç dakika içinde güvenle yolunuza devam edebilirsiniz. Kapalı AVM otoparkları, site garajları ve otoyol dinlenme tesisleri dahil Kocaeli’nin her noktasında 7/24 yerinde akü takviye ve voltaj testi hizmetimiz aktiftir.'
         ]
       }
     ],
